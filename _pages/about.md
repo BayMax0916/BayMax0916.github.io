@@ -19,7 +19,7 @@ redirect_from:
 
 I am currently a fifth-year Ph.D student in the [School of Electronic Information and Electrical Engineering](https://www.seiee.sjtu.edu.cn/) at Shanghai Jiao Tong University of China, where I am supervised by [Prof. Junfa Mao](https://www.sjtu.edu.cn/jdld/20181024/85893.html) (Academician of CAS, IEEE Fellow) and [Prof. Changzhan Gu](https://changzhan.sjtu.edu.cn/). Before that, I got my bachelor's degree at [Xidian University](https://www.xidian.edu.cn/). During my undergraduate studies, I ranked first in my major and was directly admitted to the Ph.D without entrance examination. ([My CV is here](https://drive.google.com/file/d/1I_BkiVtztKUG-d5zBtEJWYbG8L4D2NWJ/view?usp=sharing))
 
-I am the Chairman of the IEEE-MTT Student Branch Chapter (SBC) in Shanghai. I have received over ten honors and awards, including the National Scholarship (Bachelor and Ph.D), IEEE MTT-S Graduate Fellowship Award, Outstanding Graduate of Shaanxi Province, Jiachi Yang Academician Scholarship, The First CIE Student Member Sponsorship Program, The Doctoral Student Program of the Young S&T Talents Cultivation Project, CAST (Cultivated by the Chinese Institute of Electronics) and so on. Furthermore, I have received six times’ Best/Excellent Paper Awards from IEEE conferences as an author/coauthor. Additionally, I have won nine provincial and higher-level awards in competitions, such as the "Challenge Cup" National College Student Academic and Technology Competition, the National/International Mathematical Modeling Competition, the National College Student Computer Design Competition, among others.
+I am the Chairman of the IEEE-MTT Student Branch Chapter (SBC) in Shanghai. I have received over ten honors and awards, including the National Scholarship (Bachelor and Ph.D), IEEE MTT-S Graduate Fellowship Award, IEEE APS Fellowship Award, Outstanding Graduate of Shaanxi Province, Jiachi Yang Academician Scholarship, The First CIE Student Member Sponsorship Program, The Doctoral Student Program of the Young S&T Talents Cultivation Project, CAST (Cultivated by the Chinese Institute of Electronics) and so on. Furthermore, I have received six times’ Best/Excellent Paper Awards from IEEE conferences as an author/coauthor. Additionally, I have won nine provincial and higher-level awards in competitions, such as the "Challenge Cup" National College Student Academic and Technology Competition, the National/International Mathematical Modeling Competition, the National College Student Computer Design Competition, among others.
 
 My research interests include 4-D sparse MIMO FMCW millimeter-wave  radar systems and sensing techniques. I have published more than 30 papers and I have been involved in projects such as National Key R&D Program of China and Natural Science Foundation Program of China.
 
@@ -39,6 +39,7 @@ My research interests include 4-D sparse MIMO FMCW millimeter-wave  radar system
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🎉🎉 I am greatly honored to receive the IEEE APS Fellowship Award!
 - *2026.09*: &nbsp;🎉🎉 One paper (first author) on AI-enabled sparse array design for V-band short-range MIMO FMCW radar is accepted by TAP!
 - *2026.06*: &nbsp;🎉🎉 I became a reviewer for [2026 IEEE International Conference on Intelligent Systems and Interdisciplinary Applications](https://www.ieeeisaia.com/)！
 - *2026.05*: &nbsp;🎉🎉 I am greatly honored to receive the IEEE MTT-S IWS SBC Chair Support Program!
@@ -791,6 +792,7 @@ My research interests include 4-D sparse MIMO FMCW millimeter-wave  radar system
 
 # 🏅 Honors and Awards
 
+- *2026.12* IEEE APS Fellowship Award
 - *2026.05* IEEE MTT-S IWS SBC Chair Support Program
 - *2026.02* IEEE MTT-S Graduate Fellowship Award
 - *2025.12* The Doctoral Student Program of the Young S&T Talents Cultivation Project, CAST (Cultivated by the Chinese Institute of Electronics)
@@ -812,6 +814,7 @@ My research interests include 4-D sparse MIMO FMCW millimeter-wave  radar system
 - *2019.09* First Prize Scholarship and Outstanding Student of Xidian University
 
 # 👨‍💻 Academic activities
+- *2026.11* I became a reviewer for [IEEE Sensors Journal](https://ieee-sensors.org/ieee-sensors-journal/)
 - *2026.06* I became a reviewer for [2026 IEEE International Conference on Intelligent Systems and Interdisciplinary Applications](https://www.ieeeisaia.com/)
 - *2026.03* I became a reviewer for [IEEE Transactions on Radar Systems](https://ieee-aess.org/publication/ieee-transactions-radar-systems)
 - *2026.03* I became a reviewer for [IEEE Microwave and Wireless Technology Letters](https://mtt.org/publications/mwtl/)
