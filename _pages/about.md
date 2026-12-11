@@ -104,7 +104,7 @@ My research interests include 4-D sparse MIMO FMCW millimeter-wave  radar system
   </div>
  <div style="flex: 1;">
     <h2 style="margin: 0;">
-      <a href=" " style="color: black; text-decoration: none;">
+      <a href="https://ieeexplore.ieee.org/document/11735320" style="color: black; text-decoration: none;">
         Multi-Branch Fusion Network-Enabled Sparse Array Design for V-Band Short-Range MIMO FMCW Radar Sensing Applications
       </a>
     </h2>
@@ -115,6 +115,7 @@ My research interests include 4-D sparse MIMO FMCW millimeter-wave  radar system
       <li>Compared with analytical AF calculation, a computational speedup exceeding 20× is achieved while a relative root mean square error of 6.61% is maintained. Based on the proposed design method, a sparse array is synthesized and integrated into a custom-developed V-band 4T4R MIMO radar prototype for experimental validation in short-range sensing scenarios. </li>
     </ul>
   </div>
+
 
 
 
